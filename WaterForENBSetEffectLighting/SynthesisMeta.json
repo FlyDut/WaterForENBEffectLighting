@@ -1,0 +1,16 @@
+{
+  "Nickname": "WaterforENBEffectLighting",
+  "Visibility": "Visible",
+  "OneLineDescription": "",
+  "LongDescription": "",
+  "PreferredAutoVersioning": "Default",
+  "RequiredMods": [],
+  "TargetedReleases": [
+    "SkyrimLE",
+    "SkyrimSE",
+    "SkyrimVR",
+    "SkyrimSEGog",
+    "EnderalLE",
+    "EnderalSE"
+  ]
+}

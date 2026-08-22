@@ -1,0 +1,5 @@
+{
+  "Nickname": "Water for ENB - Set Effect Lighting",
+  "OneLineDescription": "Sets Effect Lighting in NAM0 Weather Colors for all weather records",
+  "LongDescription": "Replicates the xEdit script 'Water for ENB - Set Effect Lighting.pas'. Copies every winning WTHR weather record into the patch and sets the Effect Lighting colors in NAM0 - Weather Colors:\n\nSunrise: 64,64,64\nDay: 128,128,128\nSunset: 64,64,64\nNight: 32,32,32\n\nAll values are configurable in the settings."
+}
